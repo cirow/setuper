@@ -27,6 +27,10 @@ dbeaver)
     checkSudo
     "${PARENT_PATH}/functions/dbeaver/install.sh"
     ;;
+keepassxc)
+    checkSudo
+    "${PARENT_PATH}/functions/keepassxc/install.sh"
+    ;;
 postman)
     checkSudo
     "${PARENT_PATH}/functions/postman/install.sh"
@@ -58,6 +62,10 @@ grayjay)
 brave)
     checkSudo
     "${PARENT_PATH}/functions/brave/install.sh"
+    ;;
+asdf)
+    checkSudo
+    "${PARENT_PATH}/functions/asdf/install.sh"
     ;;
 help)
     cat "${PARENT_PATH}/functions/help"
