@@ -1,7 +1,8 @@
 #!/bin/bash
+VERSION="v0.18.0"
 CACHE_DIR="/home/${SUDO_USER}/.cache/setuper/asdf"
 mkdir -p "${CACHE_DIR}"
-wget -O "${CACHE_DIR}/asdf.tar.gz" https://github.com/asdf-vm/asdf/releases/download/v0.18.0/asdf-v0.18.0-linux-amd64.tar.gz
+wget -O "${CACHE_DIR}/asdf.tar.gz" "https://github.com/asdf-vm/asdf/releases/download/${VERSION}/asdf-${VERSION}-linux-amd64.tar.gz"
 chown -R "${SUDO_USER}":"${SUDO_USER}" "${CACHE_DIR}"
 ls -lah "${CACHE_DIR}"
 
@@ -12,3 +13,7 @@ ls "${CACHE_DIR}"
 DESTINATION="/home/${SUDO_USER}/.local/bin"
 echo ":: Moving from ${CACHE_DIR}/asdf to ${DESTINATION}/ ::"
 mv "${CACHE_DIR}/asdf" "${DESTINATION}/"
+
+# Clean cache
+rm -rf "${CACHE_DIR}"
+echo ":: Cache cleared ::"
