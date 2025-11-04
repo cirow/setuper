@@ -27,6 +27,14 @@ dbeaver)
     checkSudo
     "${PARENT_PATH}/functions/dbeaver/install.sh"
     ;;
+docker)
+    checkSudo
+    "${PARENT_PATH}/functions/docker/install.sh"
+    ;;
+nvchad)
+    checkSudo
+    "${PARENT_PATH}/functions/nvchad/install.sh"
+    ;;
 keepassxc)
     checkSudo
     "${PARENT_PATH}/functions/keepassxc/install.sh"
